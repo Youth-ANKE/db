@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+runs/
+experiment_results/
+helmet-detect/
+*.egg-info/
+dist/
+build/
+*.log
+.eggs/
+*.pt
+.gradio/
+checkpoints/
